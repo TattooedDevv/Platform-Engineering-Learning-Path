@@ -1,4 +1,4 @@
-# Golden Kubestronaut Learning Path
+# Platform Engineering Learning Path
 
 An independent, open-source learning project for cloud-native education. Learn through original lessons, hands-on labs, assignments and troubleshooting. Everyone is welcome to contribute, regardless of certification or experience.
 
