@@ -19,25 +19,39 @@ Learning materials are intended to combine original lessons, architecture diagra
 
 ## Learning paths
 
-- [LFCS — Linux Foundation Certified System Administrator](docs/certifications/lfcs/README.md) — Planned
-- [KCNA — Kubernetes and Cloud Native Associate](docs/certifications/kcna/README.md) — Initial development planned
-- [KCSA — Kubernetes and Cloud Security Associate](docs/certifications/kcsa/README.md) — Initial development planned
-- [CKA — Certified Kubernetes Administrator](docs/certifications/cka/README.md) — Planned
-- [CKAD — Certified Kubernetes Application Developer](docs/certifications/ckad/README.md) — First curriculum in development
-- [CKS — Certified Kubernetes Security Specialist](docs/certifications/cks/README.md) — Planned
-- [CKNE — Certified Kubernetes Network Engineer](docs/certifications/ckne/README.md) — Planned
-- [PCA — Prometheus Certified Associate](docs/certifications/pca/README.md) — Planned
-- [ICA — Istio Certified Associate](docs/certifications/ica/README.md) — Planned
-- [CCA — Cilium Certified Associate](docs/certifications/cca/README.md) — Planned
-- [CAPA — Certified Argo Project Associate](docs/certifications/capa/README.md) — Planned
-- [CGOA — Certified GitOps Associate](docs/certifications/cgoa/README.md) — Planned
-- [CBA — Certified Backstage Associate](docs/certifications/cba/README.md) — Planned
-- [OTCA — OpenTelemetry Certified Associate](docs/certifications/otca/README.md) — Planned
-- [KCA — Kyverno Certified Associate](docs/certifications/kca/README.md) — Planned
-- [CNPA — Certified Cloud Native Platform Engineering Associate](docs/certifications/cnpa/README.md) — Planned
-- [CNPE — Certified Cloud Native Platform Engineer](docs/certifications/cnpe/README.md) — Planned
-- [KAIA — Kubernetes AI Associate](docs/certifications/kaia/README.md) — Awaiting official release
-- [CKIE — Certified Kubernetes Inference Engineer](docs/certifications/ckie/README.md) — Awaiting official release
+| Certification | Status |
+| --- | --- |
+| [LFCS — Linux Foundation Certified System Administrator](docs/certifications/lfcs/README.md) | Planned |
+| [KCNA — Kubernetes and Cloud Native Associate](docs/certifications/kcna/README.md) | Planned |
+| [KCSA — Kubernetes and Cloud Security Associate](docs/certifications/kcsa/README.md) | Planned |
+| [CKA — Certified Kubernetes Administrator](docs/certifications/cka/README.md) | Planned |
+| [CKAD — Certified Kubernetes Application Developer](docs/certifications/ckad/README.md) | **In progress** |
+| [CKS — Certified Kubernetes Security Specialist](docs/certifications/cks/README.md) | Planned |
+| [CKNE — Certified Kubernetes Network Engineer](docs/certifications/ckne/README.md) | Planned |
+| [PCA — Prometheus Certified Associate](docs/certifications/pca/README.md) | Planned |
+| [ICA — Istio Certified Associate](docs/certifications/ica/README.md) | Planned |
+| [CCA — Cilium Certified Associate](docs/certifications/cca/README.md) | Planned |
+| [CAPA — Certified Argo Project Associate](docs/certifications/capa/README.md) | Planned |
+| [CGOA — Certified GitOps Associate](docs/certifications/cgoa/README.md) | Planned |
+| [CBA — Certified Backstage Associate](docs/certifications/cba/README.md) | Planned |
+| [OTCA — OpenTelemetry Certified Associate](docs/certifications/otca/README.md) | Planned |
+| [KCA — Kyverno Certified Associate](docs/certifications/kca/README.md) | Planned |
+| [CNPA — Certified Cloud Native Platform Engineering Associate](docs/certifications/cnpa/README.md) | Planned |
+| [CNPE — Certified Cloud Native Platform Engineer](docs/certifications/cnpe/README.md) | Planned |
+| [KAIA — Kubernetes AI Associate](docs/certifications/kaia/README.md) | Planned (awaiting official release) |
+| [CKIE — Certified Kubernetes Inference Engineer](docs/certifications/ckie/README.md) | Planned (awaiting official release) |
+
+**Status guide:** Completed — written, reviewed, and available; In progress — actively being developed; Planned — on the roadmap, not yet in development.
+
+### Current development: CKAD
+
+| Content | Status |
+| --- | --- |
+| Chapter 1 — Kubernetes Fundamentals | **In progress** |
+| Guided labs | Planned |
+| Scenario-based labs | Planned |
+| Integrated challenges | Planned |
+| Knowledge assessments | Planned |
 
 ## Planned hands-on labs and assessments
 
